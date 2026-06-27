@@ -1,0 +1,8 @@
+../Core/Src/main.c:73:6:displayDigit	1
+../Core/Src/main.c:85:6:clearDisplay	1
+../Core/Src/main.c:98:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/main.c:116:5:main	5
+../Core/Src/main.c:188:6:SystemClock_Config	3
+../Core/Src/main.c:235:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:268:13:MX_GPIO_Init	1
+../Core/Src/main.c:354:6:Error_Handler	1
